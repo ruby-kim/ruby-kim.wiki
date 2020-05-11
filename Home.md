@@ -1,4 +1,6 @@
 # Job Reference Site(Korean)
+* [jojoldu/junior-recruit-scheduler](https://github.com/jojoldu/junior-recruit-scheduler): 주니어 개발자 채용 정보
+
 |Feild|Repo|Explanation|
 |:--:|:--:|:--:|
 |Android|[devetude/Android-Interview-QnA](https://github.com/devetude/Android-Interview-QnA)|안드로이드 면접 질문과 답|
