@@ -25,3 +25,20 @@
 |:--:|:--:|
 |cheese10yun/TIL|[:octocat:](https://github.com/cheese10yun/TIL)|
 |namjuemy/TIL|[:octocat:](https://github.com/namjunemy/TIL)|
+
+<br><br><br>
+
+# IT Company Tech Blog
+|Company|Site|
+|:--:|:--:|
+|네이버(NAVER)|[NAVER D2](https://d2.naver.com/home)|
+|카카오(kakao)|[kakao Tech](https://tech.kakao.com/blog/)|
+|라인(LINE)|[LINE Engineering](https://engineering.linecorp.com/ko/blog/)|
+|우아한형제들|[우아한형제들 기술블로그](http://woowabros.github.io/)|
+|NHN|[TOAST Meetup](https://meetup.toast.com/)|
+|쿠팡(Coupang)|[쿠팡 기술블로그](https://medium.com/coupang-tech)|
+|티몬|[티몬의 개발이야기](https://tmondev.blog.me/)|
+|야놀자|[야놀자 기술블로그](https://yanolja.github.io/)|
+|데일리호텔(Daily Hotel)|[DAILYHOTEL](https://dailyhotel.io/)|
+|||
+|||
