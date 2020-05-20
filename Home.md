@@ -40,10 +40,22 @@
 |티몬|[티몬의 개발이야기](https://tmondev.blog.me/)|
 |야놀자|[야놀자 기술블로그](https://yanolja.github.io/)|
 |데일리호텔(Daily Hotel)|[DAILYHOTEL](https://dailyhotel.io/)|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|VCNC|[VCNC Engineering Blog](http://engineering.vcnc.co.kr/)|
+|레진|[레진 기술 블로그](https://tech.lezhin.com/)|
+|스포카(Spoqa)|[Spoqa 기술 블로그](https://spoqa.github.io/)|
+|스타일쉐어(StyleShare)|[StyleShare](https://medium.com/styleshare)|
+|굿닥|[굿닥 엔지니어링 블로그](http://dev.goodoc.co.kr/)|
+|크로키(Croquis)|[ZIGZAG 기술 블로그](https://devblog.croquis.com/ko/)|
+|페이스북(facebook)|[facebook Engineering](https://engineering.fb.com/)|
+|마이크로소프트(Microsoft)|[Microsoft Tech Community](https://techcommunity.microsoft.com/t5/custom/page/page-id/Blogs)|
+|트위터(Twitter)|[Engineering](https://blog.twitter.com/engineering/en_us.html)|
+|넷플릭스(Netflix)|[The Netflix Tech Blog](https://medium.com/netflix-techblog)|
+|아마존(Amazon)|[Amazon Developer Blogs](https://developer.amazon.com/blogs)|
+|구글(Google)|[Google Developers](https://developers.googleblog.com/)|
+|페이팔(PayPal)|[PayPal Engineering Blog](https://www.paypal-engineering.com/)|
+|에어비앤비(Airbnb)|[Airbnb Engineering & Data Science](https://medium.com/airbnb-engineering)|
+|드롭박스(Dropbox)|[Dropbox Tech Blog](https://blogs.dropbox.com/tech/)|
+|인스타그램(Instagram)|[Instagram Engineering](https://engineering.instagram.com/)|
+|이베이(ebay)|[ebay Tech Blog](https://www.ebayinc.com/stories/blogs/tech/)|
+|링크드인(Linkedin)|[Linkedin Engineering](https://engineering.linkedin.com/blog)|
+|깃허브(github)|[Github Engineering](https://githubengineering.com/)|
