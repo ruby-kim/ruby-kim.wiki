@@ -11,7 +11,8 @@
 |Data<br>science|[zzsza/Datascience-Interview-Questions](https://github.com/zzsza/Datascience-Interview-Questions)|데이터사이언스 인터뷰 질문|
 |**Data<br>structure**|[devetude/Data-Structure-QnA](https://github.com/devetude/Data-Structure-QnA)|자료구조 면접 질문과 답|
 |Front|[baeharam/Must-Know-About-Frontend](https://github.com/baeharam/Must-Know-About-Frontend)|취준생이라면 반드시 알아야 하는 프론트엔드 관련 지식들|
-|Info|[innovationacademy-kr/software-resources](https://github.com/innovationacademy-kr/software-resources)|개발관련 블로그, 카페 목록|
+|Info|[gyoogle/tech-interview-for-developer](https://github.com/gyoogle/tech-interview-for-developer)|신입 개발자 전공 지식 & 기술 면접 백과사전|
+||[innovationacademy-kr/software-resources](https://github.com/innovationacademy-kr/software-resources)|개발관련 블로그, 카페 목록|
 ||[Integerous/goQuality-dev-contents](https://github.com/Integerous/goQuality-dev-contents)|고퀄리티 개발 컨텐츠 모음|
 ||[JaeYeopHan/Interview_Question_for_Beginner](https://github.com/JaeYeopHan/Interview_Question_for_Beginner)|주니어 개발자들을 위한 인터뷰 질문 팁|
 ||[oaksong/developers-retrospective](https://github.com/oaksong/developers-retrospective)|개발자 회고 모음|
