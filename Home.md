@@ -1,7 +1,6 @@
 # Job Reference Site (Eng + Kor)
 * [jojoldu/junior-recruit-scheduler](https://github.com/jojoldu/junior-recruit-scheduler): 주니어 개발자 채용 정보
 * [gcreddy42/hiring2020](https://github.com/gcreddy42/hiring2020): Internship status of companies - COVID-19
-* [MaximAbramchuck/awesome-interview-questions](https://github.com/MaximAbramchuck/awesome-interview-questions): A curated awesome list of lists of interview questions
 
 |Feild|Repo|Explanation|
 |:--:|:--:|:--:|
@@ -15,6 +14,7 @@
 ||[innovationacademy-kr/software-resources](https://github.com/innovationacademy-kr/software-resources)|개발관련 블로그, 카페 목록|
 ||[Integerous/goQuality-dev-contents](https://github.com/Integerous/goQuality-dev-contents)|고퀄리티 개발 컨텐츠 모음|
 ||[JaeYeopHan/Interview_Question_for_Beginner](https://github.com/JaeYeopHan/Interview_Question_for_Beginner)|주니어 개발자들을 위한 인터뷰 질문 팁|
+||[MaximAbramchuck/awesome-interview-questions](https://github.com/MaximAbramchuck/awesome-interview-questions)|A curated awesome list of lists of interview questions|
 ||[oaksong/developers-retrospective](https://github.com/oaksong/developers-retrospective)|개발자 회고 모음|
 ||[sarojaba/awesome-devblog](https://github.com/sarojaba/awesome-devblog)|국내 개발 블로그 모음|
 ||[WooVictory/Ready-For-Tech-Interview](https://github.com/WooVictory/Ready-For-Tech-Interview)|신입 개발자로서 준비를 하기 위해 지식을 정리하는 공간|
