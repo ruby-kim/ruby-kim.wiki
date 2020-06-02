@@ -25,6 +25,7 @@
 
 # Certificate
 |Repo|Explanation|
+|:--:|:--:|
 |[PARKINHYO/Engineer-Information-Processing](https://github.com/PARKINHYO/Engineer-Information-Processing)||정보처리기사 핵심개념 정리|
 
 
