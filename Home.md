@@ -18,16 +18,23 @@
 ||[oaksong/developers-retrospective](https://github.com/oaksong/developers-retrospective)|개발자 회고 모음|
 ||[sarojaba/awesome-devblog](https://github.com/sarojaba/awesome-devblog)|국내 개발 블로그 모음|
 ||[WooVictory/Ready-For-Tech-Interview](https://github.com/WooVictory/Ready-For-Tech-Interview)|신입 개발자로서 준비를 하기 위해 지식을 정리하는 공간|
-|Ios|[ClintJang/ios-swift-objc-questions-and-answers](https://github.com/ClintJang/ios-swift-objc-questions-and-answers)| iOS (swift, objc)개발을 하면서 알게된 질문과 답변 모음|
+|Ios|[ClintJang/ios-swift-objc-questions-and-answers](https://github.com/ClintJang/ios-swift-objc-questions-and-answers)| iOS(swift, objc) 개발을 하면서 알게된 질문과 답변 모음|
 |Java|[devetude/Java-Interview-QnA](https://github.com/devetude/Java-Interview-QnA)|자바 면접 질문과 답|
 
 <br><br><br>
 
+# Certificate
+|Repo|Explanation|
+|[PARKINHYO/Engineer-Information-Processing](https://github.com/PARKINHYO/Engineer-Information-Processing)||정보처리기사 핵심개념 정리|
+
+
+<br><br><br>
+
 # TIL
-|repo|site|
-|:--:|:--:|
-|cheese10yun/TIL|[:octocat:](https://github.com/cheese10yun/TIL)|
-|namjuemy/TIL|[:octocat:](https://github.com/namjunemy/TIL)|
+|Repo|
+|:--:|
+|[cheese10yun/TIL](https://github.com/cheese10yun/TIL)|
+|[namjuemy/TIL](https://github.com/namjunemy/TIL)|
 
 <br><br><br>
 
