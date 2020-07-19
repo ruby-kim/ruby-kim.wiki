@@ -1,5 +1,6 @@
 # Job Reference Site (Eng + Kor)
 * [jojoldu/junior-recruit-scheduler](https://github.com/jojoldu/junior-recruit-scheduler): 주니어 개발자 채용 정보
+* [milooy](https://github.com/milooy/remote-or-flexible-work-company-in-korea): 한국 자율/원격 출퇴근 회사 리스트
 * [gcreddy42/hiring2020](https://github.com/gcreddy42/hiring2020): Internship status of companies - COVID-19
 
 |Feild|Repo|Explanation|
